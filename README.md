@@ -3,7 +3,6 @@
 
 **Neste perfil compatilho meus projetos pessoais e acadêmicos que venho realizando ao longo dos meses que estudo programação, espero que gostem! 🥰**
 
-</br>
 
   <h2>Algumas informações sobre mim: </h2> 
 
