@@ -11,9 +11,9 @@
 
 - 🔍 Atualmente estou estudando
  
-- 👩🏽‍💻 Estudando Automação e IA aplicada a processos e atendimento
+- 👩🏽‍💻 Estudando Carreira QA: processos e automação de testes 
 
-- 💡 Nível de Conhecimento: Básico (até o momento)
+- 💡 Nível de Conhecimento: Mediano (até o momento)
 
 - 🤝🏽 Procuro colaborar com meus colegas de trabalho e nas comunidades de tecnologia
 
